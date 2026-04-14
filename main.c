@@ -49,7 +49,7 @@ int main()
     int boxY = (height - (360 + paddingY * 2)) / 2;
 
 
-    const char *text = "Boh Mingle's Visual Sorting";
+    const char *text = "Alex Roy's Visual Sorting";
     int fontSize = 40;
     int textWidth = MeasureText(text, fontSize);
     int x = (width - textWidth) / 2;
