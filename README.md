@@ -4,6 +4,8 @@ The window and handling are all done by raylib, which on my machine is really ea
 However I would recommend following the instructions to setup raylib and then just modify the Makefile if you need to
 however the makefile should be fine after installing raylib.
 
+Raylib Github: https://github.com/raysan5/raylib/wiki
+
 
 The sorting.c and sorting.h files contain both a step approach to sorting and a real approach. This means that you can 
 find actual working sorting algorithms that are not just meant to visualization in there. Obviously due to the fact that it had
